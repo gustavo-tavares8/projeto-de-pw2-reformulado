@@ -1,0 +1,99 @@
+body{
+    height: 100vh;
+    background-color: rgb(63, 0, 63);
+}
+.formula{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.img{
+    display: flex;
+    background-image: url(IMG/Nameless.png);
+    width: 30%;
+    height: 30%;
+    background-repeat: no-repeat;
+    background-position: center;
+    justify-content: center;
+    filter: drop-shadow(1px 1px 10px white);
+    transition: 2s ease;
+}
+.img:hover{
+    scale: 120%;
+    filter: drop-shadow(1px 1px 25px white);
+}
+form{
+    filter: drop-shadow(1px 5px 10px white);
+    display: flex;
+    flex-direction: column;
+    min-width: 300px;
+    width:20%;
+    height: 50%;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: solid 1px rgb(255, 255, 255);
+    border-radius: 10px;
+    background-color: #F8F8FF;
+    transition: 1s ease;
+    image-rendering: -webkit-optimize-contrast;
+    transform-origin: center;
+}
+form:hover{
+    scale: 110%;
+    filter: drop-shadow(1px 1px 20px #F8F8FF);
+}
+label{
+    font-size: clamp(1.5rem, 1vw, 3rem);
+}
+input{
+    padding: 10px;
+    width: 60%;
+    height: 3%;
+    border-radius: 8px;
+    border: none;
+    appearance: none;
+    outline: none;
+    filter: drop-shadow(1px 1px 4px rgb(0, 0, 0));
+    transition: 0.5s ease;
+    image-rendering: -webkit-optimize-contrast;
+    transform-origin: center;
+}
+input:hover{
+    scale: 105%;
+    filter: drop-shadow(1px 7px 8px rgb(0, 0, 0));
+}
+button{
+    position: relative;
+    margin-top: 5%;
+    bottom: 0%;
+    width: 60%;
+    height: 8%;
+    border-radius: 8px;
+    border: none;
+    appearance: none;
+    background-color: red;
+    color: white;
+    transition: 0.5s ease;
+    image-rendering: -webkit-optimize-contrast;
+    transform-origin: center;
+}
+button:hover{
+    bottom: 1%;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+footer{
+    color: white;
+}
+.cad-link{
+    color: black;
+    text-decoration: none;
+    cursor: default;
+}
+.cad-link a{
+    text-decoration: none;
+}
